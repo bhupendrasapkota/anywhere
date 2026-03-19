@@ -1,0 +1,10 @@
+// Post interaction types
+export const INTERACTION_TYPE_VIEW = 'view';
+export const INTERACTION_TYPE_INTERESTED = 'interested';
+export const INTERACTION_TYPE_ATTENDING = 'attending';
+
+export const ALL_INTERACTION_TYPES = [
+  INTERACTION_TYPE_VIEW,
+  INTERACTION_TYPE_INTERESTED,
+  INTERACTION_TYPE_ATTENDING
+];

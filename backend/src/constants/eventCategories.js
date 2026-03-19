@@ -1,0 +1,20 @@
+// Event category constants
+export const EVENT_CATEGORY_CONCERT = 'concert';
+export const EVENT_CATEGORY_FESTIVAL = 'festival';
+export const EVENT_CATEGORY_SPORTS = 'sports';
+export const EVENT_CATEGORY_PARTY = 'party';
+export const EVENT_CATEGORY_MEETUP = 'meetup';
+export const EVENT_CATEGORY_FOOD = 'food';
+export const EVENT_CATEGORY_NIGHTLIFE = 'nightlife';
+export const EVENT_CATEGORY_OTHER = 'other';
+
+export const ALL_EVENT_CATEGORIES = [
+  EVENT_CATEGORY_CONCERT,
+  EVENT_CATEGORY_FESTIVAL,
+  EVENT_CATEGORY_SPORTS,
+  EVENT_CATEGORY_PARTY,
+  EVENT_CATEGORY_MEETUP,
+  EVENT_CATEGORY_FOOD,
+  EVENT_CATEGORY_NIGHTLIFE,
+  EVENT_CATEGORY_OTHER
+];
